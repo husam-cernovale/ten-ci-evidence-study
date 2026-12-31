@@ -11,6 +11,12 @@ Originally released as a TEN technical research note on 23 December 2026 (v0.1.0
 
 A successful test-runner exit alone does not establish that an externally specified closed set of tests executed successfully. This exploratory study compares acceptance rules across controlled synthetic pytest and Node.js panels. It is not peer-reviewed research, a security proof, a production integration or an AI model benchmark.
 
+## Verified study preview
+
+![Visual summary of 42 matching checksums, 200 corrected receipts, 36 excluded receipts, and panel-specific false acceptance counts](verification-preview.jpg)
+
+Blender-rendered visual summary of the frozen receipt verification and reported per-family/round results; these counts are not pooled or estimates of production failure rates. See the original report for gate definitions.
+
 ## Research and reproduction
 
 - [Original frozen README and full replay instructions](../README.md)
